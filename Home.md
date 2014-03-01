@@ -1,1 +1,1 @@
-Welcome to the gwt-storage wiki!
+* [Getting Started](https://github.com/seanchenxi/gwt-storage/wiki/Getting-Started)
