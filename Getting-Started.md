@@ -8,8 +8,8 @@ If you are using GWT version...|Then use gwt-storage versions...
 [GWT 2.5.0](https://code.google.com/p/google-web-toolkit/downloads/detail?name=gwt-2.5.0.zip)|[gwt-storage-1.0.jar](https://github.com/seanchenxi/gwt-storage/releases/tag/gwt-storage-1.0)
 
 # Adding gwt-storage to an GWT Project
-## Get latest release
-* Download jar [gwt-storage-<version>.jar](https://github.com/seanchenxi/gwt-storage/releases/), or 
+## Get release gwt-storage
+* Download [gwt-storage-<version>.jar](https://github.com/seanchenxi/gwt-storage/releases/), or 
 * Use maven *(available for v1.2.0+)* 
 ```xml
 <dependency>
