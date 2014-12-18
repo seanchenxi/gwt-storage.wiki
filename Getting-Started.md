@@ -3,6 +3,7 @@ Please make sure your *GWT* and *gwt-storage* versions are compatible.
 
 If you are using GWT version...|Then use gwt-storage versions...
 --- | --- 
+[GWT 2.7.0](http://www.gwtproject.org/versions.html)|[gwt-storage-1.3.0.jar](https://github.com/seanchenxi/gwt-storage/releases/tag/v1.3.0)
 [GWT 2.6.x](http://www.gwtproject.org/versions.html)|[gwt-storage-1.2.1.jar](https://github.com/seanchenxi/gwt-storage/releases/tag/v1.2.1)
 [GWT 2.5.1](https://code.google.com/p/google-web-toolkit/downloads/detail?name=gwt-2.5.1.zip)|[gwt-storage-1.2.0.jar](https://github.com/seanchenxi/gwt-storage/releases/tag/v1.2.0)
 [GWT 2.5.1](https://code.google.com/p/google-web-toolkit/downloads/detail?name=gwt-2.5.1.zip)|[gwt-storage-1.1.jar](https://github.com/seanchenxi/gwt-storage/releases/tag/v1.1)
