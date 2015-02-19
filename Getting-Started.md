@@ -105,8 +105,8 @@ public class Value implements Serializable{
 
 ## Declare web storage persistable type
 ### Use `StorageKeyProvider` to provide the persistable class list *(v1.2.0+, recommended)*
-* Create an interface to extend <a target="_blank" href="http://seanchenxi.github.io/gwt-storage/javadoc/1.2.0/com/seanchenxi/gwt/storage/client/StorageKeyProvider.html ">`com.seanchenxi.gwt.storage.client.StorageKeyProvider`</a>
-* Declare a method to return the <a target="_blank" href="http://seanchenxi.github.io/gwt-storage/javadoc/1.2.0/com/seanchenxi/gwt/storage/client/StorageKey.html">`com.seanchenxi.gwt.storage.client.StorageKey<PERSISTABLE CLASS TYPE>`</a>
+* Create an interface to extend <a target="_blank" href="http://seanchenxi.github.io/gwt-storage/javadoc/1.3.0/com/seanchenxi/gwt/storage/client/StorageKeyProvider.html">`com.seanchenxi.gwt.storage.client.StorageKeyProvider`</a>
+* Declare a method to return the <a target="_blank" href="http://seanchenxi.github.io/gwt-storage/javadoc/1.3.0/com/seanchenxi/gwt/storage/client/StorageKey.html">`com.seanchenxi.gwt.storage.client.StorageKey<PERSISTABLE CLASS TYPE>`</a>
 * Example:
 ```java
 import com.seanchenxi.gwt.storage.client.StorageKey;
