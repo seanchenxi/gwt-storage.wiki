@@ -12,14 +12,18 @@ If you are using GWT version...|Then use gwt-storage versions...
 
 # Adding gwt-storage to an GWT Project
 ## Get gwt-storage release 
-* Download [gwt-storage-<version>.jar](https://github.com/seanchenxi/gwt-storage/releases/), or 
+* Download [gwt-storage-${version}.jar](https://github.com/seanchenxi/gwt-storage/releases/), or 
 * Use maven *(available for v1.2.0+)* 
 ```xml
 <dependency>
     <groupId>com.seanchenxi.gwt</groupId>
     <artifactId>gwt-storage</artifactId>
-    <version>1.2.0</version>
+    <version>1.4.0</version>
     <scope>provided</scope>
+    <!-- 
+        If you want to do sever side object2string serialization, 
+        you should change the scope to compile
+    -->
 </dependency>
 ``` 
 
